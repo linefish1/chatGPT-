@@ -1,0 +1,7 @@
+{
+  "name": "chatgpt",
+  "description": "chatgpt用于营销的界面",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
